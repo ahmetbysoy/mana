@@ -1,0 +1,6 @@
+{
+  "name": "FAİZ REİS - Faz 1: Canlı Veri Omurgası",
+  "description": "Binance USDⓈ-M Futures BTCUSDT 7/24 canlı veri toplama, doğrulama, kurtarma ve SQLite WAL saklama omurgası.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

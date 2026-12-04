@@ -1,0 +1,22 @@
+[Unit]
+Description=FAIZ REIS Faz 1 - Binance USD-M Futures Canli Veri Omurgasi
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=faizreis
+Group=faizreis
+WorkingDirectory=/opt/faiz-reis
+Environment=PYTHONUNBUFFERED=1
+Environment=FAIZ_DATA_DIR=/opt/faiz-reis/data
+ExecStart=/opt/faiz-reis/.venv/bin/python /opt/faiz-reis/main.py run
+Restart=always
+RestartSec=5
+StartLimitIntervalSec=0
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=faiz-reis
+
+[Install]
+WantedBy=multi-user.target

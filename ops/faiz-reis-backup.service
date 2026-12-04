@@ -1,0 +1,12 @@
+[Unit]
+Description=FAIZ REIS Gunluk SQLite WAL Yedekleme
+
+[Service]
+Type=oneshot
+User=faizreis
+Group=faizreis
+WorkingDirectory=/opt/faiz-reis
+Environment=FAIZ_DATA_DIR=/opt/faiz-reis/data
+ExecStart=/opt/faiz-reis/ops/backup_db.sh
+StandardOutput=journal
+StandardError=journal
